@@ -190,11 +190,14 @@ Add a server with:
 -----
 
 * Devolopment roadmap
-|------------------+-------+---------------+------------|
-|       <c>        |  <c>  | <l>           |    <c>     |
-|       Date       |  Who  | Task          |   Status   |
-|------------------+-------+---------------+------------|
-| <2026-11-25 Wed> | K2aze | Auth route    | PROCESSING |
-| <2026-11-25 Wed> | K2aze | Auth frontend | PROCESSING |
+|------------------+-------+---------------+--------|
+|       <c>        |  <c>  | <l>           |  <c>   |
+|       Date       |  Who  | Task          | Status |
+|------------------+-------+---------------+--------|
+| <2026-11-25 Wed> | K2aze | Auth route    |  DONE  |
+| <2026-11-25 Wed> | K2aze | Auth frontend |  DONE  |
 
 
+* Notes
+** WAIT Enable csrf token
+Delete =validateCsrfTokens= in [[./src/bootstrap/app.php::20][app.php]]
